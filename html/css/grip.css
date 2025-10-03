@@ -1,0 +1,85 @@
+@import "normalize.css";
+
+@import url("https://use.typekit.net/gyi1bae.css");
+
+*,
+*:before,
+*:after {
+	box-sizing: border-box;
+}
+
+html {
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	font-size: 10px;
+	font-weight: normal; 
+	line-height: 1.6; 
+	color: #000000;
+}
+
+body {
+	font-family: adelle-sans, 'Adelle Sans', sans-serif;
+	font-size: 1.8rem;
+}
+
+h1 {
+	font-family: adelle, 'Adelle', serif;
+	font-weight: 600;
+	color: #0B0E9E;
+	display: inline-block;
+	vertical-align: middle;
+	font-style: italic;
+	line-height: 1.2;
+	font-size: 3.4rem;
+	margin: 0 0 0.75em 0;
+}
+
+a {
+	color: #000000;
+	transition: all 0.2s ease-in-out;
+}
+	
+a:focus,
+a:hover,
+a:active {
+	color: #0B0E9E;
+}
+
+a img {
+	border: 0;
+}
+
+p {
+	margin: 0 0 1em;
+}
+
+p.fineprint {
+	font-size: 0.65em;
+}
+
+.wrapper {
+	width: 100%;
+	margin: 4rem auto;
+	padding: 0 20px;
+}
+
+@media only screen and (min-width: 1024px) {
+	
+	h1 {
+		line-height: 1.4;
+	}
+	
+	body {
+		font-size: 2.4rem;
+	}
+	
+	.logo--grip {
+		width: 176px;
+		height: 192px;
+	}
+	
+	.wrapper {
+		max-width: 960px;
+		margin: 8rem auto;
+	}
+}
