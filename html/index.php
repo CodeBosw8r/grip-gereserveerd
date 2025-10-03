@@ -13,11 +13,11 @@ if (strpos($serverName, ':') !== false) $serverName = substr($serverName, 0, str
     <meta name="description" content="<?php echo $serverName; ?> is gereserveerd">
     <meta name="author" content="Grip Online">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="shortcut icon" href="images/favicon.png">
-    <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192x192.png">
-    <link rel="apple-touch-icon" type="image/png" sizes="180x180" href="images/apple-touch-icon-180x180.png">
+    <link rel="shortcut icon" href="/images/favicon.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192x192.png">
+    <link rel="apple-touch-icon" type="image/png" sizes="180x180" href="/images/apple-touch-icon-180x180.png">
     <link rel="home" href="/" title="Homepage">
-    <link rel="stylesheet" type="text/css" href="css/grip.css" media="screen, tv, projection, print">
+    <link rel="stylesheet" type="text/css" href="/css/grip.css" media="screen, tv, projection, print">
 </head>
 
 <body>
@@ -27,7 +27,7 @@ if (strpos($serverName, ':') !== false) $serverName = substr($serverName, 0, str
             <?php echo $serverName; ?> is gereserveerd
         </h1>
         <p>
-            <a href="https://www.grip.nl/" title="Grip Online"><img class="logo--grip" src="images/logo.svg" width="117" height="128" alt="Grip Online" title="Grip Online"></a>
+            <a href="https://www.grip.nl/" title="Grip Online"><img class="logo--grip" src="/images/logo.svg" width="117" height="128" alt="Grip Online" title="Grip Online"></a>
         </p>
         <p>
             Zie <a href="https://www.grip.nl/" title="Grip Online">https://www.grip.nl/</a> voor meer informatie en het laatste nieuws.<br />
